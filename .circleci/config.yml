@@ -262,7 +262,7 @@ workflows:
           context: &ctx-build "ocean-build"
           matrix:
             parameters:
-              python-version: &python-versions ["3.11", "3.12", "3.13", "3.14"]
+              python-version: &python-versions ["3.11", "3.12", "3.13", "3.14", "3.15"]
               pip-constraints:
                 - "dwave-preprocessing==0.6.6"
                 - "dwave-preprocessing~=0.6.0"
